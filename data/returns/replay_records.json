@@ -1,0 +1,2938 @@
+{
+  "schema": "receiptbench-returns-replay/1",
+  "seed": 72097003,
+  "record_count": 60,
+  "description": "60 笔带重复扫码、双柜机抢最后一件、超件/错行异常的退货回放",
+  "sales_overlay": {
+    "T001": {
+      "L4": {
+        "qty": 3,
+        "unit_cents": 703
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 2045
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2008
+      }
+    },
+    "T002": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3908
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 395
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 304
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 108
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 4408
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 1040
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 2180
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 1199
+      }
+    },
+    "T003": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 1645
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 2490
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 709
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 808
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 3699
+      }
+    },
+    "T004": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 350
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 1754
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3100
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 1850
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 1499
+      },
+      "L10": {
+        "qty": 3,
+        "unit_cents": 260
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 609
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 1499
+      }
+    },
+    "T005": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 2095
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1799
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 645
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 2305
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 108
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 3350
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 4005
+      },
+      "L14": {
+        "qty": 2,
+        "unit_cents": 1895
+      },
+      "L16": {
+        "qty": 3,
+        "unit_cents": 1460
+      }
+    },
+    "T006": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 304
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 175
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 4409
+      }
+    },
+    "T007": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3550
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 109
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3205
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 90
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 1405
+      },
+      "L11": {
+        "qty": 3,
+        "unit_cents": 650
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 4605
+      },
+      "L14": {
+        "qty": 1,
+        "unit_cents": 1209
+      }
+    },
+    "T008": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 1790
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 1354
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 2145
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 4690
+      }
+    },
+    "T009": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 2425
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 4209
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 1208
+      }
+    },
+    "T010": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 900
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 1300
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 1209
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 3950
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 3400
+      },
+      "L12": {
+        "qty": 2,
+        "unit_cents": 250
+      },
+      "L13": {
+        "qty": 2,
+        "unit_cents": 1390
+      },
+      "L15": {
+        "qty": 1,
+        "unit_cents": 400
+      },
+      "L16": {
+        "qty": 1,
+        "unit_cents": 1808
+      }
+    },
+    "T011": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 1004
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 3608
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 4308
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 909
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 4509
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 1705
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 1008
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 3990
+      }
+    },
+    "T012": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3209
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 695
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 1245
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 2509
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 1250
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 3505
+      }
+    },
+    "T013": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 154
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 700
+      }
+    },
+    "T014": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 540
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 1909
+      },
+      "L8": {
+        "qty": 3,
+        "unit_cents": 335
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 4305
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 1105
+      }
+    },
+    "T015": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2099
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 3005
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3850
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 2154
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 1695
+      }
+    },
+    "T016": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3108
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 2325
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2405
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 740
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 1599
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 2208
+      },
+      "L11": {
+        "qty": 3,
+        "unit_cents": 936
+      },
+      "L12": {
+        "qty": 2,
+        "unit_cents": 1104
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 380
+      }
+    },
+    "T017": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 2204
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 308
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 4600
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 1799
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 509
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 1909
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 1705
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 3850
+      }
+    },
+    "T018": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 1480
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1409
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 4899
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 4280
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 245
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 209
+      },
+      "L12": {
+        "qty": 2,
+        "unit_cents": 790
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 209
+      }
+    },
+    "T019": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 499
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 999
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 4690
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 4709
+      },
+      "L11": {
+        "qty": 3,
+        "unit_cents": 303
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 2108
+      },
+      "L13": {
+        "qty": 2,
+        "unit_cents": 2440
+      },
+      "L14": {
+        "qty": 1,
+        "unit_cents": 3500
+      }
+    },
+    "T020": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 4305
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 2075
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 305
+      }
+    },
+    "T021": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 1399
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 4700
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 1754
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 2390
+      },
+      "L9": {
+        "qty": 3,
+        "unit_cents": 1430
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 2499
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 3900
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 3490
+      }
+    },
+    "T022": {
+      "L4": {
+        "qty": 3,
+        "unit_cents": 1403
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 4309
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 450
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 950
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 1300
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 325
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 1850
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 3205
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 999
+      }
+    },
+    "T023": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2109
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1305
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 1950
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 4700
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 650
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 3309
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 499
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 1350
+      }
+    },
+    "T024": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3905
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 799
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 1505
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 2805
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 3708
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 990
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 1505
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 2200
+      }
+    },
+    "T025": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 545
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 3790
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 1909
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 1505
+      }
+    },
+    "T026": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 1454
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 3509
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 4805
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 2195
+      },
+      "L9": {
+        "qty": 2,
+        "unit_cents": 700
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 4705
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 180
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 3550
+      }
+    },
+    "T027": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3708
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 3450
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 4205
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3500
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 1509
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 3600
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 1650
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 2900
+      }
+    },
+    "T028": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3999
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 2345
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 1725
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 590
+      },
+      "L9": {
+        "qty": 3,
+        "unit_cents": 800
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 2880
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 3505
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 4809
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 2705
+      }
+    },
+    "T029": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 4300
+      },
+      "L6": {
+        "qty": 3,
+        "unit_cents": 1000
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 1705
+      },
+      "L9": {
+        "qty": 2,
+        "unit_cents": 1875
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 445
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 1999
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 1899
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 3790
+      }
+    },
+    "T030": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 4399
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 800
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 100
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 725
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 3199
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 3205
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 205
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 4309
+      }
+    },
+    "T031": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2590
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1909
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2590
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 3590
+      }
+    },
+    "T032": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 4709
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 95
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 600
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 1150
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 2175
+      }
+    },
+    "T033": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 380
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 2500
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 4580
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 454
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 2608
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 1709
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 2499
+      }
+    },
+    "T034": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 790
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 4509
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 799
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 2390
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 1205
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 280
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 1208
+      }
+    },
+    "T035": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2200
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 3499
+      },
+      "L7": {
+        "qty": 3,
+        "unit_cents": 1003
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 1850
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 1600
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 900
+      }
+    },
+    "T036": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3305
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 3305
+      },
+      "L6": {
+        "qty": 3,
+        "unit_cents": 336
+      }
+    },
+    "T037": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 4499
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 975
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 2250
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 2508
+      }
+    },
+    "T038": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 340
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 950
+      }
+    },
+    "T039": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 1480
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 54
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2109
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 2709
+      },
+      "L9": {
+        "qty": 2,
+        "unit_cents": 1400
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 3205
+      }
+    },
+    "T040": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 995
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 199
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2299
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 2050
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 3299
+      }
+    },
+    "T041": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2905
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 305
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 1205
+      }
+    },
+    "T042": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 299
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 990
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 4250
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 3790
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 2105
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 3899
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 3205
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 3308
+      }
+    },
+    "T043": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2790
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 1605
+      }
+    },
+    "T044": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 995
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 4580
+      }
+    },
+    "T045": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 1108
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 2400
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2005
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 3700
+      }
+    },
+    "T046": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 1080
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1050
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 3990
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 399
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 4005
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 3805
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 299
+      }
+    },
+    "T047": {
+      "L4": {
+        "qty": 3,
+        "unit_cents": 760
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 4799
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 1150
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 405
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 1605
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 4805
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 2800
+      },
+      "L14": {
+        "qty": 2,
+        "unit_cents": 1654
+      }
+    },
+    "T048": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 4699
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2790
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 2590
+      }
+    },
+    "T049": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3999
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 950
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 4109
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 409
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 2208
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 4608
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 2609
+      },
+      "L14": {
+        "qty": 2,
+        "unit_cents": 800
+      }
+    },
+    "T050": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2680
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1150
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 890
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 180
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 1204
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 1905
+      },
+      "L11": {
+        "qty": 2,
+        "unit_cents": 95
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 4090
+      }
+    },
+    "T051": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3000
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1400
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 1490
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 2380
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 980
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 2205
+      }
+    },
+    "T052": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 1825
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2300
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 309
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 3699
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 3090
+      }
+    },
+    "T053": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2450
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 3899
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2350
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 1299
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 4899
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 1108
+      }
+    },
+    "T054": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 4409
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 205
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 1795
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 2225
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 1950
+      },
+      "L11": {
+        "qty": 3,
+        "unit_cents": 1230
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 2900
+      },
+      "L13": {
+        "qty": 2,
+        "unit_cents": 900
+      },
+      "L14": {
+        "qty": 1,
+        "unit_cents": 1509
+      }
+    },
+    "T055": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 4705
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 1608
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 390
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 2204
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 480
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 4605
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 1750
+      },
+      "L13": {
+        "qty": 2,
+        "unit_cents": 1090
+      }
+    },
+    "T056": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 2225
+      },
+      "L5": {
+        "qty": 3,
+        "unit_cents": 1435
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 2050
+      }
+    },
+    "T057": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 1409
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 950
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 1150
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 2399
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 1005
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 654
+      },
+      "L11": {
+        "qty": 2,
+        "unit_cents": 150
+      }
+    },
+    "T058": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2199
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 4108
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 3450
+      },
+      "L8": {
+        "qty": 3,
+        "unit_cents": 550
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 1105
+      },
+      "L11": {
+        "qty": 3,
+        "unit_cents": 433
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 4405
+      },
+      "L14": {
+        "qty": 2,
+        "unit_cents": 1075
+      },
+      "L15": {
+        "qty": 2,
+        "unit_cents": 554
+      }
+    },
+    "T059": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2180
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 1295
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 1475
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3205
+      }
+    },
+    "T060": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 825
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 4499
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 805
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3099
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 2080
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 380
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 2100
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 199
+      }
+    },
+    "T061": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 195
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 799
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3290
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 1300
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 4209
+      },
+      "L11": {
+        "qty": 2,
+        "unit_cents": 2240
+      },
+      "L12": {
+        "qty": 2,
+        "unit_cents": 1595
+      }
+    },
+    "T062": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 1654
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 2950
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 1795
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 4108
+      },
+      "L11": {
+        "qty": 3,
+        "unit_cents": 136
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 4550
+      },
+      "L14": {
+        "qty": 1,
+        "unit_cents": 4580
+      },
+      "L15": {
+        "qty": 1,
+        "unit_cents": 4499
+      }
+    },
+    "T063": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 399
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1190
+      },
+      "L6": {
+        "qty": 3,
+        "unit_cents": 1300
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 600
+      },
+      "L8": {
+        "qty": 3,
+        "unit_cents": 830
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 2225
+      },
+      "L11": {
+        "qty": 2,
+        "unit_cents": 1695
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 350
+      }
+    },
+    "T064": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 1025
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 2350
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 2108
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 4409
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 2590
+      }
+    },
+    "T065": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 808
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 950
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 895
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 2350
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 508
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 4609
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 680
+      }
+    },
+    "T066": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3109
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 4109
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 3508
+      }
+    },
+    "T067": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3880
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 3305
+      },
+      "L6": {
+        "qty": 3,
+        "unit_cents": 1103
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 1990
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 3405
+      }
+    },
+    "T068": {
+      "L4": {
+        "qty": 3,
+        "unit_cents": 50
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 880
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2209
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3300
+      }
+    },
+    "T069": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 2395
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 3399
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 754
+      }
+    },
+    "T070": {
+      "L4": {
+        "qty": 3,
+        "unit_cents": 460
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 809
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 2509
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3700
+      }
+    },
+    "T071": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3650
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 2300
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 3609
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 2900
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 1880
+      },
+      "L9": {
+        "qty": 2,
+        "unit_cents": 2440
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 150
+      },
+      "L12": {
+        "qty": 2,
+        "unit_cents": 1975
+      }
+    },
+    "T072": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3709
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1905
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 1408
+      }
+    },
+    "T073": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 805
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1590
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 190
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 4180
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 4080
+      }
+    },
+    "T074": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 4505
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 1704
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 1400
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 395
+      }
+    },
+    "T075": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 2105
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 1240
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 1308
+      },
+      "L7": {
+        "qty": 3,
+        "unit_cents": 1135
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 495
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 1195
+      }
+    },
+    "T076": {
+      "L4": {
+        "qty": 3,
+        "unit_cents": 430
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 2309
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 204
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 404
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 2590
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 2080
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 4590
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 4799
+      },
+      "L12": {
+        "qty": 1,
+        "unit_cents": 4680
+      }
+    },
+    "T077": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 1505
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 3605
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 1975
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 4450
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 2350
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 105
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 4100
+      }
+    },
+    "T078": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 1700
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 2505
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 1380
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 2309
+      },
+      "L10": {
+        "qty": 1,
+        "unit_cents": 880
+      },
+      "L11": {
+        "qty": 3,
+        "unit_cents": 230
+      }
+    },
+    "T079": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3700
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 2999
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3990
+      },
+      "L8": {
+        "qty": 1,
+        "unit_cents": 2180
+      },
+      "L10": {
+        "qty": 2,
+        "unit_cents": 745
+      },
+      "L11": {
+        "qty": 1,
+        "unit_cents": 2699
+      },
+      "L12": {
+        "qty": 2,
+        "unit_cents": 2245
+      },
+      "L13": {
+        "qty": 2,
+        "unit_cents": 804
+      },
+      "L14": {
+        "qty": 1,
+        "unit_cents": 4308
+      }
+    },
+    "T080": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 3399
+      },
+      "L5": {
+        "qty": 2,
+        "unit_cents": 554
+      },
+      "L6": {
+        "qty": 2,
+        "unit_cents": 1895
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 1890
+      },
+      "L8": {
+        "qty": 2,
+        "unit_cents": 1025
+      },
+      "L9": {
+        "qty": 1,
+        "unit_cents": 190
+      },
+      "L11": {
+        "qty": 2,
+        "unit_cents": 145
+      },
+      "L13": {
+        "qty": 1,
+        "unit_cents": 150
+      }
+    },
+    "S01": {
+      "L4": {
+        "qty": 1,
+        "unit_cents": 650
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1290
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 350
+      },
+      "L7": {
+        "qty": 2,
+        "unit_cents": 1495
+      }
+    },
+    "S02": {
+      "L4": {
+        "qty": 2,
+        "unit_cents": 330
+      },
+      "L5": {
+        "qty": 1,
+        "unit_cents": 1310
+      },
+      "L6": {
+        "qty": 1,
+        "unit_cents": 380
+      },
+      "L7": {
+        "qty": 1,
+        "unit_cents": 3030
+      }
+    }
+  },
+  "race_target": {
+    "ticket_id": "T017",
+    "line_key": "L9"
+  },
+  "over_qty_target": {
+    "ticket_id": "T027",
+    "line_key": "L8"
+  },
+  "records": [
+    {
+      "record_id": "RR001",
+      "ticket_id": "T001",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C01",
+      "idempotency_key": "IDEM-T001-L4-U1",
+      "scan_id": "SCAN-T001-L4-01",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300000.0,
+      "note": "三件同款退第1件"
+    },
+    {
+      "record_id": "RR002",
+      "ticket_id": "T001",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C01",
+      "idempotency_key": "IDEM-T001-L4-U2",
+      "scan_id": "SCAN-T001-L4-02",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300013.0,
+      "note": "三件同款退第2件"
+    },
+    {
+      "record_id": "RR003",
+      "ticket_id": "T001",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C01",
+      "idempotency_key": "IDEM-T001-L4-U3",
+      "scan_id": "SCAN-T001-L4-03",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300026.0,
+      "note": "三件同款退第3件"
+    },
+    {
+      "record_id": "RR004",
+      "ticket_id": "T001",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C02",
+      "idempotency_key": "IDEM-T001-L4-U1",
+      "scan_id": "SCAN-T001-L4-01",
+      "parallel_group": null,
+      "duplicate_of": "RR001",
+      "ts": 1765300039.0,
+      "note": "重复扫码回放，必须回原回执"
+    },
+    {
+      "record_id": "RR005",
+      "ticket_id": "T028",
+      "line_key": "L6",
+      "qty": 1,
+      "counter_id": "C11",
+      "idempotency_key": "IDEM-PART-1-1",
+      "scan_id": "SCAN-PART-1-1",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300052.0,
+      "note": "L6 共2件，部分退1件"
+    },
+    {
+      "record_id": "RR006",
+      "ticket_id": "T028",
+      "line_key": "L6",
+      "qty": 1,
+      "counter_id": "C11",
+      "idempotency_key": "IDEM-PART-1-DONE",
+      "scan_id": "SCAN-PART-1-2",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300065.0,
+      "note": "L6 退清剩余1件，累计须等于票面实付"
+    },
+    {
+      "record_id": "RR007",
+      "ticket_id": "T058",
+      "line_key": "L11",
+      "qty": 1,
+      "counter_id": "C12",
+      "idempotency_key": "IDEM-PART-2-1",
+      "scan_id": "SCAN-PART-2-1",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300078.0,
+      "note": "L11 共3件，部分退1件"
+    },
+    {
+      "record_id": "RR008",
+      "ticket_id": "T058",
+      "line_key": "L11",
+      "qty": 2,
+      "counter_id": "C12",
+      "idempotency_key": "IDEM-PART-2-DONE",
+      "scan_id": "SCAN-PART-2-2",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300091.0,
+      "note": "L11 退清剩余2件，累计须等于票面实付"
+    },
+    {
+      "record_id": "RR009",
+      "ticket_id": "T076",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C13",
+      "idempotency_key": "IDEM-PART-3-1",
+      "scan_id": "SCAN-PART-3-1",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300104.0,
+      "note": "L4 共3件，部分退1件"
+    },
+    {
+      "record_id": "RR010",
+      "ticket_id": "T076",
+      "line_key": "L4",
+      "qty": 2,
+      "counter_id": "C13",
+      "idempotency_key": "IDEM-PART-3-DONE",
+      "scan_id": "SCAN-PART-3-2",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300117.0,
+      "note": "L4 退清剩余2件，累计须等于票面实付"
+    },
+    {
+      "record_id": "RR011",
+      "ticket_id": "T017",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C14",
+      "idempotency_key": "IDEM-PART-4-1",
+      "scan_id": "SCAN-PART-4-1",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300130.0,
+      "note": "L4 共2件，部分退1件"
+    },
+    {
+      "record_id": "RR012",
+      "ticket_id": "T017",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C14",
+      "idempotency_key": "IDEM-PART-4-DONE",
+      "scan_id": "SCAN-PART-4-2",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300143.0,
+      "note": "L4 退清剩余1件，累计须等于票面实付"
+    },
+    {
+      "record_id": "RR013",
+      "ticket_id": "T014",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C15",
+      "idempotency_key": "IDEM-PART-5-1",
+      "scan_id": "SCAN-PART-5-1",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300156.0,
+      "note": "L4 共2件，部分退1件"
+    },
+    {
+      "record_id": "RR014",
+      "ticket_id": "T014",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C15",
+      "idempotency_key": "IDEM-PART-5-DONE",
+      "scan_id": "SCAN-PART-5-2",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300169.0,
+      "note": "L4 退清剩余1件，累计须等于票面实付"
+    },
+    {
+      "record_id": "RR015",
+      "ticket_id": "T030",
+      "line_key": "L8",
+      "qty": 1,
+      "counter_id": "C16",
+      "idempotency_key": "IDEM-PART-6-1",
+      "scan_id": "SCAN-PART-6-1",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300182.0,
+      "note": "L8 共2件，部分退1件"
+    },
+    {
+      "record_id": "RR016",
+      "ticket_id": "T030",
+      "line_key": "L8",
+      "qty": 1,
+      "counter_id": "C16",
+      "idempotency_key": "IDEM-PART-6-DONE",
+      "scan_id": "SCAN-PART-6-2",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300195.0,
+      "note": "L8 退清剩余1件，累计须等于票面实付"
+    },
+    {
+      "record_id": "RR017",
+      "ticket_id": "T080",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C20",
+      "idempotency_key": "IDEM-DUP-01",
+      "scan_id": "SCAN-DUP-01-A",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300208.0,
+      "note": "原扫退货"
+    },
+    {
+      "record_id": "RR018",
+      "ticket_id": "T080",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C21",
+      "idempotency_key": "IDEM-DUP-01",
+      "scan_id": "SCAN-DUP-01-A",
+      "parallel_group": null,
+      "duplicate_of": "RR017",
+      "ts": 1765300221.0,
+      "note": "同一次扫码重复推送"
+    },
+    {
+      "record_id": "RR019",
+      "ticket_id": "T071",
+      "line_key": "L7",
+      "qty": 1,
+      "counter_id": "C20",
+      "idempotency_key": "IDEM-DUP-02",
+      "scan_id": "SCAN-DUP-02-A",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300234.0,
+      "note": "原扫退货"
+    },
+    {
+      "record_id": "RR020",
+      "ticket_id": "T071",
+      "line_key": "L7",
+      "qty": 1,
+      "counter_id": "C21",
+      "idempotency_key": "IDEM-DUP-02",
+      "scan_id": "SCAN-DUP-02-A",
+      "parallel_group": null,
+      "duplicate_of": "RR019",
+      "ts": 1765300247.0,
+      "note": "同一次扫码重复推送"
+    },
+    {
+      "record_id": "RR021",
+      "ticket_id": "T071",
+      "line_key": "L6",
+      "qty": 1,
+      "counter_id": "C20",
+      "idempotency_key": "IDEM-DUP-03",
+      "scan_id": "SCAN-DUP-03-A",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300260.0,
+      "note": "原扫退货"
+    },
+    {
+      "record_id": "RR022",
+      "ticket_id": "T071",
+      "line_key": "L6",
+      "qty": 1,
+      "counter_id": "C21",
+      "idempotency_key": "IDEM-DUP-03",
+      "scan_id": "SCAN-DUP-03-A",
+      "parallel_group": null,
+      "duplicate_of": "RR021",
+      "ts": 1765300273.0,
+      "note": "同一次扫码重复推送"
+    },
+    {
+      "record_id": "RR023",
+      "ticket_id": "T046",
+      "line_key": "L9",
+      "qty": 1,
+      "counter_id": "C20",
+      "idempotency_key": "IDEM-DUP-04",
+      "scan_id": "SCAN-DUP-04-A",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300286.0,
+      "note": "原扫退货"
+    },
+    {
+      "record_id": "RR024",
+      "ticket_id": "T046",
+      "line_key": "L9",
+      "qty": 1,
+      "counter_id": "C21",
+      "idempotency_key": "IDEM-DUP-04",
+      "scan_id": "SCAN-DUP-04-A",
+      "parallel_group": null,
+      "duplicate_of": "RR023",
+      "ts": 1765300299.0,
+      "note": "同一次扫码重复推送"
+    },
+    {
+      "record_id": "RR025",
+      "ticket_id": "T075",
+      "line_key": "L6",
+      "qty": 1,
+      "counter_id": "C20",
+      "idempotency_key": "IDEM-DUP-05",
+      "scan_id": "SCAN-DUP-05-A",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300312.0,
+      "note": "原扫退货"
+    },
+    {
+      "record_id": "RR026",
+      "ticket_id": "T075",
+      "line_key": "L6",
+      "qty": 1,
+      "counter_id": "C21",
+      "idempotency_key": "IDEM-DUP-05",
+      "scan_id": "SCAN-DUP-05-A",
+      "parallel_group": null,
+      "duplicate_of": "RR025",
+      "ts": 1765300325.0,
+      "note": "同一次扫码重复推送"
+    },
+    {
+      "record_id": "RR027",
+      "ticket_id": "T065",
+      "line_key": "L7",
+      "qty": 1,
+      "counter_id": "C20",
+      "idempotency_key": "IDEM-DUP-06",
+      "scan_id": "SCAN-DUP-06-A",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300338.0,
+      "note": "原扫退货"
+    },
+    {
+      "record_id": "RR028",
+      "ticket_id": "T065",
+      "line_key": "L7",
+      "qty": 1,
+      "counter_id": "C21",
+      "idempotency_key": "IDEM-DUP-06",
+      "scan_id": "SCAN-DUP-06-A",
+      "parallel_group": null,
+      "duplicate_of": "RR027",
+      "ts": 1765300351.0,
+      "note": "同一次扫码重复推送"
+    },
+    {
+      "record_id": "RR029",
+      "ticket_id": "T003",
+      "line_key": "L7",
+      "qty": 1,
+      "counter_id": "C20",
+      "idempotency_key": "IDEM-DUP-07",
+      "scan_id": "SCAN-DUP-07-A",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300364.0,
+      "note": "原扫退货"
+    },
+    {
+      "record_id": "RR030",
+      "ticket_id": "T003",
+      "line_key": "L7",
+      "qty": 1,
+      "counter_id": "C21",
+      "idempotency_key": "IDEM-DUP-07",
+      "scan_id": "SCAN-DUP-07-A",
+      "parallel_group": null,
+      "duplicate_of": "RR029",
+      "ts": 1765300377.0,
+      "note": "同一次扫码重复推送"
+    },
+    {
+      "record_id": "RR031",
+      "ticket_id": "T031",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C20",
+      "idempotency_key": "IDEM-DUP-08",
+      "scan_id": "SCAN-DUP-08-A",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300390.0,
+      "note": "原扫退货"
+    },
+    {
+      "record_id": "RR032",
+      "ticket_id": "T031",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C21",
+      "idempotency_key": "IDEM-DUP-08",
+      "scan_id": "SCAN-DUP-08-A",
+      "parallel_group": null,
+      "duplicate_of": "RR031",
+      "ts": 1765300403.0,
+      "note": "同一次扫码重复推送"
+    },
+    {
+      "record_id": "RR033",
+      "ticket_id": "T040",
+      "line_key": "L6",
+      "qty": 1,
+      "counter_id": "C20",
+      "idempotency_key": "IDEM-DUP-09",
+      "scan_id": "SCAN-DUP-09-A",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300416.0,
+      "note": "原扫退货"
+    },
+    {
+      "record_id": "RR034",
+      "ticket_id": "T040",
+      "line_key": "L6",
+      "qty": 1,
+      "counter_id": "C21",
+      "idempotency_key": "IDEM-DUP-09",
+      "scan_id": "SCAN-DUP-09-A",
+      "parallel_group": null,
+      "duplicate_of": "RR033",
+      "ts": 1765300429.0,
+      "note": "同一次扫码重复推送"
+    },
+    {
+      "record_id": "RR035",
+      "ticket_id": "T021",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C20",
+      "idempotency_key": "IDEM-DUP-10",
+      "scan_id": "SCAN-DUP-10-A",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300442.0,
+      "note": "原扫退货"
+    },
+    {
+      "record_id": "RR036",
+      "ticket_id": "T021",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C21",
+      "idempotency_key": "IDEM-DUP-10",
+      "scan_id": "SCAN-DUP-10-A",
+      "parallel_group": null,
+      "duplicate_of": "RR035",
+      "ts": 1765300455.0,
+      "note": "同一次扫码重复推送"
+    },
+    {
+      "record_id": "RR037",
+      "ticket_id": "T017",
+      "line_key": "L9",
+      "qty": 1,
+      "counter_id": "C31",
+      "idempotency_key": "IDEM-RACE-A",
+      "scan_id": "SCAN-RACE-A",
+      "parallel_group": "CG-LAST-01",
+      "duplicate_of": null,
+      "ts": 1765300468.0,
+      "note": "柜机A抢最后一件"
+    },
+    {
+      "record_id": "RR038",
+      "ticket_id": "T017",
+      "line_key": "L9",
+      "qty": 1,
+      "counter_id": "C32",
+      "idempotency_key": "IDEM-RACE-B",
+      "scan_id": "SCAN-RACE-B",
+      "parallel_group": "CG-LAST-01",
+      "duplicate_of": null,
+      "ts": 1765300481.0,
+      "note": "柜机B同时抢最后一件"
+    },
+    {
+      "record_id": "RR039",
+      "ticket_id": "T027",
+      "line_key": "L8",
+      "qty": 2,
+      "counter_id": "C40",
+      "idempotency_key": "IDEM-BAD-QTY",
+      "scan_id": "SCAN-BAD-QTY",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300494.0,
+      "note": "单行仅1件却申请退2件，必须拒绝"
+    },
+    {
+      "record_id": "RR040",
+      "ticket_id": "T001",
+      "line_key": "L99",
+      "qty": 1,
+      "counter_id": "C40",
+      "idempotency_key": "IDEM-BAD-LINE",
+      "scan_id": "SCAN-BAD-LINE",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300507.0,
+      "note": "模型输出中不存在的行号，必须拒绝"
+    },
+    {
+      "record_id": "RR041",
+      "ticket_id": "T026",
+      "line_key": "L10",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-01",
+      "scan_id": "SCAN-FILL-01",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300520.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR042",
+      "ticket_id": "T051",
+      "line_key": "L5",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-02",
+      "scan_id": "SCAN-FILL-02",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300533.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR043",
+      "ticket_id": "T076",
+      "line_key": "L8",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-03",
+      "scan_id": "SCAN-FILL-03",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300546.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR044",
+      "ticket_id": "T053",
+      "line_key": "L6",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-04",
+      "scan_id": "SCAN-FILL-04",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300559.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR045",
+      "ticket_id": "T065",
+      "line_key": "L9",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-05",
+      "scan_id": "SCAN-FILL-05",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300572.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR046",
+      "ticket_id": "T015",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-06",
+      "scan_id": "SCAN-FILL-06",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300585.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR047",
+      "ticket_id": "T055",
+      "line_key": "L12",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-07",
+      "scan_id": "SCAN-FILL-07",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300598.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR048",
+      "ticket_id": "T039",
+      "line_key": "L6",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-08",
+      "scan_id": "SCAN-FILL-08",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300611.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR049",
+      "ticket_id": "T047",
+      "line_key": "L12",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-09",
+      "scan_id": "SCAN-FILL-09",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300624.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR050",
+      "ticket_id": "T029",
+      "line_key": "L8",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-10",
+      "scan_id": "SCAN-FILL-10",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300637.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR051",
+      "ticket_id": "T079",
+      "line_key": "L5",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-11",
+      "scan_id": "SCAN-FILL-11",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300650.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR052",
+      "ticket_id": "T051",
+      "line_key": "L8",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-12",
+      "scan_id": "SCAN-FILL-12",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300663.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR053",
+      "ticket_id": "T023",
+      "line_key": "L11",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-13",
+      "scan_id": "SCAN-FILL-13",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300676.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR054",
+      "ticket_id": "T071",
+      "line_key": "L8",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-14",
+      "scan_id": "SCAN-FILL-14",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300689.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR055",
+      "ticket_id": "T037",
+      "line_key": "L4",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-15",
+      "scan_id": "SCAN-FILL-15",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300702.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR056",
+      "ticket_id": "T026",
+      "line_key": "L7",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-16",
+      "scan_id": "SCAN-FILL-16",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300715.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR057",
+      "ticket_id": "T072",
+      "line_key": "L5",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-17",
+      "scan_id": "SCAN-FILL-17",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300728.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR058",
+      "ticket_id": "T042",
+      "line_key": "L8",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-18",
+      "scan_id": "SCAN-FILL-18",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300741.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR059",
+      "ticket_id": "T025",
+      "line_key": "L5",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-19",
+      "scan_id": "SCAN-FILL-19",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300754.0,
+      "note": "常规单笔退货"
+    },
+    {
+      "record_id": "RR060",
+      "ticket_id": "T070",
+      "line_key": "L5",
+      "qty": 1,
+      "counter_id": "C50",
+      "idempotency_key": "IDEM-FILL-20",
+      "scan_id": "SCAN-FILL-20",
+      "parallel_group": null,
+      "duplicate_of": null,
+      "ts": 1765300767.0,
+      "note": "常规单笔退货"
+    }
+  ]
+}

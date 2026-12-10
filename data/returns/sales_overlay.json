@@ -1,0 +1,2142 @@
+{
+  "T001": {
+    "L4": {
+      "qty": 3,
+      "unit_cents": 703
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 2045
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2008
+    }
+  },
+  "T002": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3908
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 395
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 304
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 108
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 4408
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 1040
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 2180
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 1199
+    }
+  },
+  "T003": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 1645
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 2490
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 709
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 808
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 3699
+    }
+  },
+  "T004": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 350
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 1754
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3100
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 1850
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 1499
+    },
+    "L10": {
+      "qty": 3,
+      "unit_cents": 260
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 609
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 1499
+    }
+  },
+  "T005": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 2095
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1799
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 645
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 2305
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 108
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 3350
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 4005
+    },
+    "L14": {
+      "qty": 2,
+      "unit_cents": 1895
+    },
+    "L16": {
+      "qty": 3,
+      "unit_cents": 1460
+    }
+  },
+  "T006": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 304
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 175
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 4409
+    }
+  },
+  "T007": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3550
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 109
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3205
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 90
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 1405
+    },
+    "L11": {
+      "qty": 3,
+      "unit_cents": 650
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 4605
+    },
+    "L14": {
+      "qty": 1,
+      "unit_cents": 1209
+    }
+  },
+  "T008": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 1790
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 1354
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 2145
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 4690
+    }
+  },
+  "T009": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 2425
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 4209
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 1208
+    }
+  },
+  "T010": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 900
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 1300
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 1209
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 3950
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 3400
+    },
+    "L12": {
+      "qty": 2,
+      "unit_cents": 250
+    },
+    "L13": {
+      "qty": 2,
+      "unit_cents": 1390
+    },
+    "L15": {
+      "qty": 1,
+      "unit_cents": 400
+    },
+    "L16": {
+      "qty": 1,
+      "unit_cents": 1808
+    }
+  },
+  "T011": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 1004
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 3608
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 4308
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 909
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 4509
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 1705
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 1008
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 3990
+    }
+  },
+  "T012": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3209
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 695
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 1245
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 2509
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 1250
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 3505
+    }
+  },
+  "T013": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 154
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 700
+    }
+  },
+  "T014": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 540
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 1909
+    },
+    "L8": {
+      "qty": 3,
+      "unit_cents": 335
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 4305
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 1105
+    }
+  },
+  "T015": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2099
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 3005
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3850
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 2154
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 1695
+    }
+  },
+  "T016": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3108
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 2325
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2405
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 740
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 1599
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 2208
+    },
+    "L11": {
+      "qty": 3,
+      "unit_cents": 936
+    },
+    "L12": {
+      "qty": 2,
+      "unit_cents": 1104
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 380
+    }
+  },
+  "T017": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 2204
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 308
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 4600
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 1799
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 509
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 1909
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 1705
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 3850
+    }
+  },
+  "T018": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 1480
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1409
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 4899
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 4280
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 245
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 209
+    },
+    "L12": {
+      "qty": 2,
+      "unit_cents": 790
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 209
+    }
+  },
+  "T019": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 499
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 999
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 4690
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 4709
+    },
+    "L11": {
+      "qty": 3,
+      "unit_cents": 303
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 2108
+    },
+    "L13": {
+      "qty": 2,
+      "unit_cents": 2440
+    },
+    "L14": {
+      "qty": 1,
+      "unit_cents": 3500
+    }
+  },
+  "T020": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 4305
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 2075
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 305
+    }
+  },
+  "T021": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 1399
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 4700
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 1754
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 2390
+    },
+    "L9": {
+      "qty": 3,
+      "unit_cents": 1430
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 2499
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 3900
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 3490
+    }
+  },
+  "T022": {
+    "L4": {
+      "qty": 3,
+      "unit_cents": 1403
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 4309
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 450
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 950
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 1300
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 325
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 1850
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 3205
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 999
+    }
+  },
+  "T023": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2109
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1305
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 1950
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 4700
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 650
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 3309
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 499
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 1350
+    }
+  },
+  "T024": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3905
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 799
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 1505
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 2805
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 3708
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 990
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 1505
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 2200
+    }
+  },
+  "T025": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 545
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 3790
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 1909
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 1505
+    }
+  },
+  "T026": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 1454
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 3509
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 4805
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 2195
+    },
+    "L9": {
+      "qty": 2,
+      "unit_cents": 700
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 4705
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 180
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 3550
+    }
+  },
+  "T027": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3708
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 3450
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 4205
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3500
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 1509
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 3600
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 1650
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 2900
+    }
+  },
+  "T028": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3999
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 2345
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 1725
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 590
+    },
+    "L9": {
+      "qty": 3,
+      "unit_cents": 800
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 2880
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 3505
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 4809
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 2705
+    }
+  },
+  "T029": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 4300
+    },
+    "L6": {
+      "qty": 3,
+      "unit_cents": 1000
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 1705
+    },
+    "L9": {
+      "qty": 2,
+      "unit_cents": 1875
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 445
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 1999
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 1899
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 3790
+    }
+  },
+  "T030": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 4399
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 800
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 100
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 725
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 3199
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 3205
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 205
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 4309
+    }
+  },
+  "T031": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2590
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1909
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2590
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 3590
+    }
+  },
+  "T032": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 4709
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 95
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 600
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 1150
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 2175
+    }
+  },
+  "T033": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 380
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 2500
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 4580
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 454
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 2608
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 1709
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 2499
+    }
+  },
+  "T034": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 790
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 4509
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 799
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 2390
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 1205
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 280
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 1208
+    }
+  },
+  "T035": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2200
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 3499
+    },
+    "L7": {
+      "qty": 3,
+      "unit_cents": 1003
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 1850
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 1600
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 900
+    }
+  },
+  "T036": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3305
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 3305
+    },
+    "L6": {
+      "qty": 3,
+      "unit_cents": 336
+    }
+  },
+  "T037": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 4499
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 975
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 2250
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 2508
+    }
+  },
+  "T038": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 340
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 950
+    }
+  },
+  "T039": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 1480
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 54
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2109
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 2709
+    },
+    "L9": {
+      "qty": 2,
+      "unit_cents": 1400
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 3205
+    }
+  },
+  "T040": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 995
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 199
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2299
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 2050
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 3299
+    }
+  },
+  "T041": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2905
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 305
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 1205
+    }
+  },
+  "T042": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 299
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 990
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 4250
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 3790
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 2105
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 3899
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 3205
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 3308
+    }
+  },
+  "T043": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2790
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 1605
+    }
+  },
+  "T044": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 995
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 4580
+    }
+  },
+  "T045": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 1108
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 2400
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2005
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 3700
+    }
+  },
+  "T046": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 1080
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1050
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 3990
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 399
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 4005
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 3805
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 299
+    }
+  },
+  "T047": {
+    "L4": {
+      "qty": 3,
+      "unit_cents": 760
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 4799
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 1150
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 405
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 1605
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 4805
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 2800
+    },
+    "L14": {
+      "qty": 2,
+      "unit_cents": 1654
+    }
+  },
+  "T048": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 4699
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2790
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 2590
+    }
+  },
+  "T049": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3999
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 950
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 4109
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 409
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 2208
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 4608
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 2609
+    },
+    "L14": {
+      "qty": 2,
+      "unit_cents": 800
+    }
+  },
+  "T050": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2680
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1150
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 890
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 180
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 1204
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 1905
+    },
+    "L11": {
+      "qty": 2,
+      "unit_cents": 95
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 4090
+    }
+  },
+  "T051": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3000
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1400
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 1490
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 2380
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 980
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 2205
+    }
+  },
+  "T052": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 1825
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2300
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 309
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 3699
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 3090
+    }
+  },
+  "T053": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2450
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 3899
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2350
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 1299
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 4899
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 1108
+    }
+  },
+  "T054": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 4409
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 205
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 1795
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 2225
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 1950
+    },
+    "L11": {
+      "qty": 3,
+      "unit_cents": 1230
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 2900
+    },
+    "L13": {
+      "qty": 2,
+      "unit_cents": 900
+    },
+    "L14": {
+      "qty": 1,
+      "unit_cents": 1509
+    }
+  },
+  "T055": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 4705
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 1608
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 390
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 2204
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 480
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 4605
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 1750
+    },
+    "L13": {
+      "qty": 2,
+      "unit_cents": 1090
+    }
+  },
+  "T056": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 2225
+    },
+    "L5": {
+      "qty": 3,
+      "unit_cents": 1435
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 2050
+    }
+  },
+  "T057": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 1409
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 950
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 1150
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 2399
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 1005
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 654
+    },
+    "L11": {
+      "qty": 2,
+      "unit_cents": 150
+    }
+  },
+  "T058": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2199
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 4108
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 3450
+    },
+    "L8": {
+      "qty": 3,
+      "unit_cents": 550
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 1105
+    },
+    "L11": {
+      "qty": 3,
+      "unit_cents": 433
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 4405
+    },
+    "L14": {
+      "qty": 2,
+      "unit_cents": 1075
+    },
+    "L15": {
+      "qty": 2,
+      "unit_cents": 554
+    }
+  },
+  "T059": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2180
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 1295
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 1475
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3205
+    }
+  },
+  "T060": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 825
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 4499
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 805
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3099
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 2080
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 380
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 2100
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 199
+    }
+  },
+  "T061": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 195
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 799
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3290
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 1300
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 4209
+    },
+    "L11": {
+      "qty": 2,
+      "unit_cents": 2240
+    },
+    "L12": {
+      "qty": 2,
+      "unit_cents": 1595
+    }
+  },
+  "T062": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 1654
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 2950
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 1795
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 4108
+    },
+    "L11": {
+      "qty": 3,
+      "unit_cents": 136
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 4550
+    },
+    "L14": {
+      "qty": 1,
+      "unit_cents": 4580
+    },
+    "L15": {
+      "qty": 1,
+      "unit_cents": 4499
+    }
+  },
+  "T063": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 399
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1190
+    },
+    "L6": {
+      "qty": 3,
+      "unit_cents": 1300
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 600
+    },
+    "L8": {
+      "qty": 3,
+      "unit_cents": 830
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 2225
+    },
+    "L11": {
+      "qty": 2,
+      "unit_cents": 1695
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 350
+    }
+  },
+  "T064": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 1025
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 2350
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 2108
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 4409
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 2590
+    }
+  },
+  "T065": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 808
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 950
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 895
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 2350
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 508
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 4609
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 680
+    }
+  },
+  "T066": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3109
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 4109
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 3508
+    }
+  },
+  "T067": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3880
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 3305
+    },
+    "L6": {
+      "qty": 3,
+      "unit_cents": 1103
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 1990
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 3405
+    }
+  },
+  "T068": {
+    "L4": {
+      "qty": 3,
+      "unit_cents": 50
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 880
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2209
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3300
+    }
+  },
+  "T069": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 2395
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 3399
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 754
+    }
+  },
+  "T070": {
+    "L4": {
+      "qty": 3,
+      "unit_cents": 460
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 809
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 2509
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3700
+    }
+  },
+  "T071": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3650
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 2300
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 3609
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 2900
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 1880
+    },
+    "L9": {
+      "qty": 2,
+      "unit_cents": 2440
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 150
+    },
+    "L12": {
+      "qty": 2,
+      "unit_cents": 1975
+    }
+  },
+  "T072": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3709
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1905
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 1408
+    }
+  },
+  "T073": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 805
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1590
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 190
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 4180
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 4080
+    }
+  },
+  "T074": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 4505
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 1704
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 1400
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 395
+    }
+  },
+  "T075": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 2105
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 1240
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 1308
+    },
+    "L7": {
+      "qty": 3,
+      "unit_cents": 1135
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 495
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 1195
+    }
+  },
+  "T076": {
+    "L4": {
+      "qty": 3,
+      "unit_cents": 430
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 2309
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 204
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 404
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 2590
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 2080
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 4590
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 4799
+    },
+    "L12": {
+      "qty": 1,
+      "unit_cents": 4680
+    }
+  },
+  "T077": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 1505
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 3605
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 1975
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 4450
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 2350
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 105
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 4100
+    }
+  },
+  "T078": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 1700
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 2505
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 1380
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 2309
+    },
+    "L10": {
+      "qty": 1,
+      "unit_cents": 880
+    },
+    "L11": {
+      "qty": 3,
+      "unit_cents": 230
+    }
+  },
+  "T079": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3700
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 2999
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3990
+    },
+    "L8": {
+      "qty": 1,
+      "unit_cents": 2180
+    },
+    "L10": {
+      "qty": 2,
+      "unit_cents": 745
+    },
+    "L11": {
+      "qty": 1,
+      "unit_cents": 2699
+    },
+    "L12": {
+      "qty": 2,
+      "unit_cents": 2245
+    },
+    "L13": {
+      "qty": 2,
+      "unit_cents": 804
+    },
+    "L14": {
+      "qty": 1,
+      "unit_cents": 4308
+    }
+  },
+  "T080": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 3399
+    },
+    "L5": {
+      "qty": 2,
+      "unit_cents": 554
+    },
+    "L6": {
+      "qty": 2,
+      "unit_cents": 1895
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 1890
+    },
+    "L8": {
+      "qty": 2,
+      "unit_cents": 1025
+    },
+    "L9": {
+      "qty": 1,
+      "unit_cents": 190
+    },
+    "L11": {
+      "qty": 2,
+      "unit_cents": 145
+    },
+    "L13": {
+      "qty": 1,
+      "unit_cents": 150
+    }
+  },
+  "S01": {
+    "L4": {
+      "qty": 1,
+      "unit_cents": 650
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1290
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 350
+    },
+    "L7": {
+      "qty": 2,
+      "unit_cents": 1495
+    }
+  },
+  "S02": {
+    "L4": {
+      "qty": 2,
+      "unit_cents": 330
+    },
+    "L5": {
+      "qty": 1,
+      "unit_cents": 1310
+    },
+    "L6": {
+      "qty": 1,
+      "unit_cents": 380
+    },
+    "L7": {
+      "qty": 1,
+      "unit_cents": 3030
+    }
+  }
+}
