@@ -1,0 +1,635 @@
+[
+  {
+    "ticket_id": "T001",
+    "image": "tickets/T001.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T002",
+    "image": "tickets/T002.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T003",
+    "image": "tickets/T003.png",
+    "long_ticket": false,
+    "n_items": 5,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T004",
+    "image": "tickets/T004.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T005",
+    "image": "tickets/T005.png",
+    "long_ticket": true,
+    "n_items": 9,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T006",
+    "image": "tickets/T006.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T007",
+    "image": "tickets/T007.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T008",
+    "image": "tickets/T008.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T009",
+    "image": "tickets/T009.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T010",
+    "image": "tickets/T010.png",
+    "long_ticket": true,
+    "n_items": 9,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T011",
+    "image": "tickets/T011.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T012",
+    "image": "tickets/T012.png",
+    "long_ticket": true,
+    "n_items": 6,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T013",
+    "image": "tickets/T013.png",
+    "long_ticket": false,
+    "n_items": 2,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T014",
+    "image": "tickets/T014.png",
+    "long_ticket": false,
+    "n_items": 5,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T015",
+    "image": "tickets/T015.png",
+    "long_ticket": false,
+    "n_items": 5,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T016",
+    "image": "tickets/T016.png",
+    "long_ticket": true,
+    "n_items": 9,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T017",
+    "image": "tickets/T017.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T018",
+    "image": "tickets/T018.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T019",
+    "image": "tickets/T019.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T020",
+    "image": "tickets/T020.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T021",
+    "image": "tickets/T021.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T022",
+    "image": "tickets/T022.png",
+    "long_ticket": true,
+    "n_items": 9,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T023",
+    "image": "tickets/T023.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T024",
+    "image": "tickets/T024.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T025",
+    "image": "tickets/T025.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T026",
+    "image": "tickets/T026.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T027",
+    "image": "tickets/T027.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T028",
+    "image": "tickets/T028.png",
+    "long_ticket": true,
+    "n_items": 9,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T029",
+    "image": "tickets/T029.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T030",
+    "image": "tickets/T030.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T031",
+    "image": "tickets/T031.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T032",
+    "image": "tickets/T032.png",
+    "long_ticket": false,
+    "n_items": 5,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T033",
+    "image": "tickets/T033.png",
+    "long_ticket": true,
+    "n_items": 7,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T034",
+    "image": "tickets/T034.png",
+    "long_ticket": true,
+    "n_items": 7,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T035",
+    "image": "tickets/T035.png",
+    "long_ticket": true,
+    "n_items": 6,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T036",
+    "image": "tickets/T036.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T037",
+    "image": "tickets/T037.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T038",
+    "image": "tickets/T038.png",
+    "long_ticket": false,
+    "n_items": 2,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T039",
+    "image": "tickets/T039.png",
+    "long_ticket": true,
+    "n_items": 6,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T040",
+    "image": "tickets/T040.png",
+    "long_ticket": false,
+    "n_items": 5,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T041",
+    "image": "tickets/T041.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T042",
+    "image": "tickets/T042.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T043",
+    "image": "tickets/T043.png",
+    "long_ticket": false,
+    "n_items": 2,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T044",
+    "image": "tickets/T044.png",
+    "long_ticket": false,
+    "n_items": 2,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T045",
+    "image": "tickets/T045.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T046",
+    "image": "tickets/T046.png",
+    "long_ticket": true,
+    "n_items": 7,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T047",
+    "image": "tickets/T047.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T048",
+    "image": "tickets/T048.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T049",
+    "image": "tickets/T049.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T050",
+    "image": "tickets/T050.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T051",
+    "image": "tickets/T051.png",
+    "long_ticket": true,
+    "n_items": 6,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T052",
+    "image": "tickets/T052.png",
+    "long_ticket": false,
+    "n_items": 5,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T053",
+    "image": "tickets/T053.png",
+    "long_ticket": true,
+    "n_items": 6,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T054",
+    "image": "tickets/T054.png",
+    "long_ticket": true,
+    "n_items": 9,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T055",
+    "image": "tickets/T055.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T056",
+    "image": "tickets/T056.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T057",
+    "image": "tickets/T057.png",
+    "long_ticket": true,
+    "n_items": 7,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T058",
+    "image": "tickets/T058.png",
+    "long_ticket": true,
+    "n_items": 9,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T059",
+    "image": "tickets/T059.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T060",
+    "image": "tickets/T060.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T061",
+    "image": "tickets/T061.png",
+    "long_ticket": true,
+    "n_items": 7,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T062",
+    "image": "tickets/T062.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T063",
+    "image": "tickets/T063.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T064",
+    "image": "tickets/T064.png",
+    "long_ticket": false,
+    "n_items": 5,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T065",
+    "image": "tickets/T065.png",
+    "long_ticket": true,
+    "n_items": 7,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T066",
+    "image": "tickets/T066.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T067",
+    "image": "tickets/T067.png",
+    "long_ticket": false,
+    "n_items": 5,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T068",
+    "image": "tickets/T068.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T069",
+    "image": "tickets/T069.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T070",
+    "image": "tickets/T070.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T071",
+    "image": "tickets/T071.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T072",
+    "image": "tickets/T072.png",
+    "long_ticket": false,
+    "n_items": 3,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T073",
+    "image": "tickets/T073.png",
+    "long_ticket": false,
+    "n_items": 5,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T074",
+    "image": "tickets/T074.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T075",
+    "image": "tickets/T075.png",
+    "long_ticket": true,
+    "n_items": 6,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T076",
+    "image": "tickets/T076.png",
+    "long_ticket": true,
+    "n_items": 9,
+    "has_folded": false
+  },
+  {
+    "ticket_id": "T077",
+    "image": "tickets/T077.png",
+    "long_ticket": true,
+    "n_items": 7,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T078",
+    "image": "tickets/T078.png",
+    "long_ticket": true,
+    "n_items": 6,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T079",
+    "image": "tickets/T079.png",
+    "long_ticket": true,
+    "n_items": 9,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "T080",
+    "image": "tickets/T080.png",
+    "long_ticket": true,
+    "n_items": 8,
+    "has_folded": true
+  },
+  {
+    "ticket_id": "B01",
+    "image": "blanks/B01.png",
+    "long_ticket": false,
+    "n_items": 0,
+    "has_folded": false,
+    "is_blank": true
+  },
+  {
+    "ticket_id": "B02",
+    "image": "blanks/B02.png",
+    "long_ticket": false,
+    "n_items": 0,
+    "has_folded": false,
+    "is_blank": true
+  },
+  {
+    "ticket_id": "B03",
+    "image": "blanks/B03.png",
+    "long_ticket": false,
+    "n_items": 0,
+    "has_folded": false,
+    "is_blank": true
+  },
+  {
+    "ticket_id": "B04",
+    "image": "blanks/B04.png",
+    "long_ticket": false,
+    "n_items": 0,
+    "has_folded": false,
+    "is_blank": true
+  },
+  {
+    "ticket_id": "B05",
+    "image": "blanks/B05.png",
+    "long_ticket": false,
+    "n_items": 0,
+    "has_folded": false,
+    "is_blank": true
+  },
+  {
+    "ticket_id": "B06",
+    "image": "blanks/B06.png",
+    "long_ticket": false,
+    "n_items": 0,
+    "has_folded": false,
+    "is_blank": true
+  },
+  {
+    "ticket_id": "S01",
+    "image": "special/S01.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": true,
+    "is_special": true,
+    "cropped": true,
+    "cut_region": [
+      336,
+      476
+    ],
+    "cut_y": 340
+  },
+  {
+    "ticket_id": "S02",
+    "image": "special/S02.png",
+    "long_ticket": false,
+    "n_items": 4,
+    "has_folded": true,
+    "is_special": true,
+    "cropped": false,
+    "cut_region": null,
+    "cut_y": null
+  }
+]
